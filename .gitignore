@@ -1,0 +1,27 @@
+# Môi trường ảo
+venv/
+env/
+.venv/
+
+# Cache và Compiled code
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Biến môi trường
+.env
+.env.*
+
+# Cấu hình IDE
+.vscode/
+.idea/
+*.swp
+
+# Rác hệ điều hành
+.DS_Store
+Thumbs.db
+
+# File log hoặc database cục bộ (nếu có)
+*.log
+*.sqlite3
