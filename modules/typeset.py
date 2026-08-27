@@ -64,7 +64,7 @@ def get_optimal_font_size(text, box_width, box_height, font_path, max_font_size=
 
 def run_typeset(pil_image, boxes_data, translated_texts):
     draw = ImageDraw.Draw(pil_image)
-    font_path = "fonts/arial.ttf" 
+    font_path = "fonts/KOMIKAX_.ttf" 
 
     for idx, data in enumerate(boxes_data):
         if idx >= len(translated_texts): break
